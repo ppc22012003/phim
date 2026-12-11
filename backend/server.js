@@ -12,6 +12,9 @@ app.use('/uploads', express.static('uploads'));
 app.use(express.static('public'));
 app.use(cors());
 app.use(express.json());
+app.get('/', (req, res) => {
+    res.send('Movie Booking API is running!');
+});
 app.post(
     '/api/upload-poster',
     upload.single('poster'),
@@ -25,20 +28,26 @@ app.post(
     }
 );
 
+require('dotenv').config();
+
 const db = mysql.createConnection({
-    host: 'localhost',
-    user: 'root',
-    password: '123456',
+    host: process.env.DB_HOST,
+    port: Number(process.env.DB_PORT || 4000),
+    user: process.env.DB_USER,
+    password: process.env.DB_PASSWORD,
+    database: process.env.DB_NAME,
     timezone: '+07:00',
     dateStrings: true,
-    database: 'quanly_datvexemphim'
+    ssl: {
+        minVersion: 'TLSv1.2'
+    }
 });
 
 db.connect((err) => {
-    if(err){
-        console.log(err);
-    }else{
-        console.log('Kết nối MySQL thành công');
+    if (err) {
+        console.log('Lỗi kết nối database:', err.message);
+    } else {
+        console.log('Kết nối TiDB Cloud thành công!');
     }
 });
 
@@ -2717,6 +2726,8 @@ const path = require("path");
 // Cho phép truy cập static tất cả nội dung trong thư mục uploads
 app.use("/uploads", express.static(path.join(__dirname, "uploads")));
 
-app.listen(5000, () => {
-    console.log('Server chạy cổng 5000');
+const PORT = process.env.PORT || 5000;
+
+app.listen(PORT, () => {
+    console.log(`Server đang chạy tại cổng ${PORT}`);
 });
