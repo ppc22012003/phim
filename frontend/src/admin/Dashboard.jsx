@@ -32,7 +32,7 @@ function Dashboard() {
         try {
 
             const res = await axios.get(
-                `http://localhost:5000/api/dashboard/cards?type=${value}`
+                `https://web-dat-ve-xem-phim-api.onrender.com/api/dashboard/cards?type=${value}`
             );
 
             setCards(res.data);

@@ -25,14 +25,14 @@ function DatVe() {
 
             const resShowtime =
                 await axios.get(
-                    `http://localhost:5000/api/thong-tin-dat-ve/${id}`
+                    `https://web-dat-ve-xem-phim-api.onrender.com/api/thong-tin-dat-ve/${id}`
                 );
 
             setShowtime(resShowtime.data);
 
             const resGhe =
                 await axios.get(
-                    `http://localhost:5000/api/dat-ve/${id}`
+                    `https://web-dat-ve-xem-phim-api.onrender.com/api/dat-ve/${id}`
                 );
 
             setGhe(resGhe.data);

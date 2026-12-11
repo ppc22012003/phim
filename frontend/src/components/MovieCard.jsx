@@ -37,7 +37,7 @@ function MovieCard({ phim }) {
                 <img
                     src={
                         phim.poster
-                            ? `http://localhost:5000${phim.poster}`
+                            ? `https://web-dat-ve-xem-phim-api.onrender.com${phim.poster}`
                             : "https://via.placeholder.com/300x450"
                     }
                     alt={phim.ten_phim}

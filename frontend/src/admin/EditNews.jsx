@@ -22,7 +22,7 @@ function EditNews() {
     useEffect(() => {
 
         axios
-            .get(`http://localhost:5000/api/tin-tuc/${id}`)
+            .get(`https://web-dat-ve-xem-phim-api.onrender.com/api/tin-tuc/${id}`)
             .then((res) => {
 
                 const item = res.data;
@@ -34,7 +34,7 @@ function EditNews() {
                 setLoaiTin(item.loai_tin);
 
                 setPreview(
-                    `http://localhost:5000${item.hinh_anh}`
+                    `https://web-dat-ve-xem-phim-api.onrender.com${item.hinh_anh}`
                 );
 
             })
@@ -76,7 +76,7 @@ function EditNews() {
 
         axios
             .put(
-                `http://localhost:5000/api/tin-tuc/${id}`,
+                `https://web-dat-ve-xem-phim-api.onrender.com/api/tin-tuc/${id}`,
                 formData
             )
             .then(() => {

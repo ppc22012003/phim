@@ -16,7 +16,7 @@ function VeCuaToi() {
         if (!user) return;
 
       axios.get(
-    `http://localhost:5000/api/ve-cua-toi/${user.ma_tai_khoan}`
+    `https://web-dat-ve-xem-phim-api.onrender.com/api/ve-cua-toi/${user.ma_tai_khoan}`
 )
 .then((res) => {
 
@@ -78,7 +78,7 @@ function VeCuaToi() {
                                         <div className="card shadow h-100">
 
                                             <img
-                                                src={`http://localhost:5000${ve.poster}`}
+                                                src={`https://web-dat-ve-xem-phim-api.onrender.com${ve.poster}`}
                                                 className="card-img-top"
                                                 style={{
                                                     height: "420px",

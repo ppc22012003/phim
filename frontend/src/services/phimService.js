@@ -1,10 +1,10 @@
 import axios from "axios";
 
 export const layDanhSachPhim = () => {
-    return axios.get("http://localhost:5000/api/phim");
+    return axios.get("https://web-dat-ve-xem-phim-api.onrender.com/api/phim");
 };
 export const layChiTietPhim = (id) => {
     return axios.get(
-        `http://localhost:5000/api/phim/${id}`
+        `https://web-dat-ve-xem-phim-api.onrender.com/api/phim/${id}`
     );
 };

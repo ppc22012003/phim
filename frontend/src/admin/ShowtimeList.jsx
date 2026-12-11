@@ -24,7 +24,7 @@ function ShowtimeList() {
         try {
 
             const res = await axios.get(
-                "http://localhost:5000/api/suat-chieu"
+                "https://web-dat-ve-xem-phim-api.onrender.com/api/suat-chieu"
             );
 
             setShowtimes(res.data);
@@ -48,7 +48,7 @@ function ShowtimeList() {
         try {
 
             await axios.delete(
-                `http://localhost:5000/api/suat-chieu/${id}`
+                `https://web-dat-ve-xem-phim-api.onrender.com/api/suat-chieu/${id}`
             );
 
             alert("Xóa thành công!");

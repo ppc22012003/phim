@@ -13,7 +13,7 @@ function TinTuc() {
     useEffect(() => {
 
         axios
-            .get("http://localhost:5000/api/tin-tuc")
+            .get("https://web-dat-ve-xem-phim-api.onrender.com/api/tin-tuc")
             .then(res => setNews(res.data))
             .catch(err => console.log(err));
 
@@ -71,7 +71,7 @@ function TinTuc() {
                             <div className="card shadow h-100">
 
                                 <img
-                                    src={`http://localhost:5000${item.hinh_anh}`}
+                                    src={`https://web-dat-ve-xem-phim-api.onrender.com${item.hinh_anh}`}
                                     className="card-img-top"
                                     style={{
                                         height:220,

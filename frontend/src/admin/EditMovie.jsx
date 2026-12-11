@@ -21,7 +21,7 @@ function EditMovie() {
     try {
 
         const res = await axios.get(
-            `http://localhost:5000/api/phim/${id}`
+            `https://web-dat-ve-xem-phim-api.onrender.com/api/phim/${id}`
         );
 
         const movieData = {
@@ -65,7 +65,7 @@ function EditMovie() {
         );
 
         const res = await axios.post(
-            "http://localhost:5000/api/upload-poster",
+            "https://web-dat-ve-xem-phim-api.onrender.com/api/upload-poster",
             formData
         );
 
@@ -102,7 +102,7 @@ function EditMovie() {
         );
 
         const res = await axios.put(
-            `http://localhost:5000/api/phim/${id}`,
+            `https://web-dat-ve-xem-phim-api.onrender.com/api/phim/${id}`,
             data
         );
 
@@ -334,7 +334,7 @@ function EditMovie() {
                         movie.poster && (
 
                             <img
-                                src={`http://localhost:5000${movie.poster}`}
+                                src={`https://web-dat-ve-xem-phim-api.onrender.com${movie.poster}`}
                                 alt=""
                                 width="200"
                                 className="mb-3 rounded"

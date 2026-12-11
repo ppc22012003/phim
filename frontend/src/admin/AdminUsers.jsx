@@ -42,7 +42,7 @@ const [editUser,setEditUser]=useState({
 
     const loadUsers = () => {
         axios
-            .get("http://localhost:5000/api/admin/users")
+            .get("https://web-dat-ve-xem-phim-api.onrender.com/api/admin/users")
             .then((res) => {
                 setUsers(res.data);
             })
@@ -67,7 +67,7 @@ const [editUser,setEditUser]=useState({
         }
 
         axios
-            .delete(`http://localhost:5000/api/admin/users/${id}`)
+            .delete(`https://web-dat-ve-xem-phim-api.onrender.com/api/admin/users/${id}`)
             .then(() => loadUsers())
             .catch((err) => console.log(err));
 
@@ -87,7 +87,7 @@ const [editUser,setEditUser]=useState({
 
     axios.post(
 
-        "http://localhost:5000/api/admin/users",
+        "https://web-dat-ve-xem-phim-api.onrender.com/api/admin/users",
 
         newUser
 
@@ -130,7 +130,7 @@ const updateUser = () => {
 
     axios.put(
 
-        `http://localhost:5000/api/admin/users/${editUser.ma_tai_khoan}`,
+        `https://web-dat-ve-xem-phim-api.onrender.com/api/admin/users/${editUser.ma_tai_khoan}`,
 
         editUser
 

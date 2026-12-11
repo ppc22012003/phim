@@ -29,7 +29,7 @@ function MoviePieChart() {
     useEffect(() => {
 
         axios
-            .get("http://localhost:5000/api/dashboard/movie-pie")
+            .get("https://web-dat-ve-xem-phim-api.onrender.com/api/dashboard/movie-pie")
             .then((res) => {
 
                 console.log("Movie Pie API:", res.data);

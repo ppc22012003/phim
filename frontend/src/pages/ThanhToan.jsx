@@ -44,7 +44,7 @@ const thanhToanMomo = async () => {
 
         const res = await axios.post(
 
-            "http://localhost:5000/api/momo-payment",
+            "https://web-dat-ve-xem-phim-api.onrender.com/api/momo-payment",
 
             {
                 amount:
@@ -221,7 +221,7 @@ const giamCombo = (id) => {
 useEffect(() => {
 
     axios
-        .get("http://localhost:5000/api/combo")
+        .get("https://web-dat-ve-xem-phim-api.onrender.com/api/combo")
         .then((res) => {
 
             setCombos(res.data);
@@ -290,7 +290,7 @@ const qrUrl =
     try {
 
         await axios.post(
-            "http://localhost:5000/api/dat-ve",
+            "https://web-dat-ve-xem-phim-api.onrender.com/api/dat-ve",
             {
                 ma_tai_khoan: user.ma_tai_khoan,
                 ma_suat_chieu: maSuatChieu,
@@ -481,7 +481,7 @@ const qrUrl =
                                         <div className="card h-100 shadow-sm">
 
                                             <img
-                                                src={`http://localhost:5000${combo.hinh_anh}`}
+                                                src={`https://web-dat-ve-xem-phim-api.onrender.com${combo.hinh_anh}`}
                                                 className="card-img-top"
                                                 alt={combo.ten_combo}
                                             />

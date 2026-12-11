@@ -32,7 +32,7 @@ function QuanLyRap() {
 
         const res =
             await axios.get(
-                "http://localhost:5000/api/rap"
+                "https://web-dat-ve-xem-phim-api.onrender.com/api/rap"
             );
 
         setRaps(res.data);
@@ -63,7 +63,7 @@ function QuanLyRap() {
 
             await axios.put(
 
-                `http://localhost:5000/api/rap/${idEdit}`,
+                `https://web-dat-ve-xem-phim-api.onrender.com/api/rap/${idEdit}`,
 
                 form
 
@@ -77,7 +77,7 @@ function QuanLyRap() {
 
             await axios.post(
 
-                "http://localhost:5000/api/rap",
+                "https://web-dat-ve-xem-phim-api.onrender.com/api/rap",
 
                 form
 
@@ -131,7 +131,7 @@ modal.show();
 
         await axios.delete(
 
-            `http://localhost:5000/api/rap/${id}`
+            `https://web-dat-ve-xem-phim-api.onrender.com/api/rap/${id}`
 
         );
 

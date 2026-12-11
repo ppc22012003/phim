@@ -20,7 +20,7 @@ function ChiTietVe() {
     useEffect(() => {
 
         axios
-            .get(`http://localhost:5000/api/chi-tiet-ve/${maDatVe}`)
+            .get(`https://web-dat-ve-xem-phim-api.onrender.com/api/chi-tiet-ve/${maDatVe}`)
             .then((res) => {
 
                 console.log(res.data);
@@ -83,7 +83,7 @@ function ChiTietVe() {
                         <div className="col-lg-4">
 
                             <img
-                                src={`http://localhost:5000${ve.poster}`}
+                                src={`https://web-dat-ve-xem-phim-api.onrender.com${ve.poster}`}
                                 alt=""
                                 className="img-fluid rounded-start"
                                 style={{

@@ -27,7 +27,7 @@ function ChiTietPhim() {
 
         axios
             .get(
-                `http://localhost:5000/api/phim/${id}/lich-chieu`
+                `https://web-dat-ve-xem-phim-api.onrender.com/api/phim/${id}/lich-chieu`
             )
             .then((res) => {
 
@@ -86,7 +86,7 @@ function ChiTietPhim() {
                     <div className="col-md-4">
 
                         <img
-                            src={`http://localhost:5000${phim.poster}`}
+                            src={`https://web-dat-ve-xem-phim-api.onrender.com${phim.poster}`}
                             alt={phim.ten_phim}
                             className="img-fluid rounded shadow"
                         />

@@ -1,11 +1,11 @@
 function Banner() {
 
     const banners = [
-        'http://localhost:5000/uploads/banners/b1.jpg',
-        'http://localhost:5000/uploads/banners/b2.jpg',
-        'http://localhost:5000/uploads/banners/b3.jpg',
-        'http://localhost:5000/uploads/banners/b4.jpg',
-        'http://localhost:5000/uploads/banners/b5.jpg'
+        'https://web-dat-ve-xem-phim-api.onrender.com/uploads/banners/b1.jpg',
+        'https://web-dat-ve-xem-phim-api.onrender.com/uploads/banners/b2.jpg',
+        'https://web-dat-ve-xem-phim-api.onrender.com/uploads/banners/b3.jpg',
+        'https://web-dat-ve-xem-phim-api.onrender.com/uploads/banners/b4.jpg',
+        'https://web-dat-ve-xem-phim-api.onrender.com/uploads/banners/b5.jpg'
     ];
 
     return (

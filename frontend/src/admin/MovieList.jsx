@@ -25,7 +25,7 @@ function MovieList() {
         try {
 
             const res = await axios.get(
-                "http://localhost:5000/api/phim"
+                "https://web-dat-ve-xem-phim-api.onrender.com/api/phim"
             );
 
             setMovies(res.data);
@@ -54,7 +54,7 @@ function MovieList() {
         try {
 
             await axios.delete(
-                `http://localhost:5000/api/phim/${id}`
+                `https://web-dat-ve-xem-phim-api.onrender.com/api/phim/${id}`
             );
 
             alert("Xóa phim thành công!");
@@ -256,7 +256,7 @@ function MovieList() {
                                                     <img
                                                         src={
                                                             movie.poster
-                                                                ? `http://localhost:5000${movie.poster}`
+                                                                ? `https://web-dat-ve-xem-phim-api.onrender.com${movie.poster}`
                                                                 : "https://via.placeholder.com/110x160"
                                                         }
                                                         alt={movie.ten_phim}

@@ -46,7 +46,7 @@ function AddNews() {
         }
 
         axios.post(
-            "http://localhost:5000/api/tin-tuc",
+            "https://web-dat-ve-xem-phim-api.onrender.com/api/tin-tuc",
             formData
         )
         .then(() => {

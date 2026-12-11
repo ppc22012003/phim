@@ -28,7 +28,7 @@ function DanhSachRap() {
             }
 
             const res = await axios.get(
-                `http://localhost:5000/api/rap/${maRap}`
+                `https://web-dat-ve-xem-phim-api.onrender.com/api/rap/${maRap}`
             );
 
             setRap(res.data);

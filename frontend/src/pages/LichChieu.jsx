@@ -15,7 +15,7 @@ function LichChieu() {
         const maRap = localStorage.getItem("ma_rap");
 
         axios
-            .get("http://localhost:5000/api/lich-chieu", {
+            .get("https://web-dat-ve-xem-phim-api.onrender.com/api/lich-chieu", {
                 params: {
                     ma_rap: maRap,
                 },
@@ -116,7 +116,7 @@ function LichChieu() {
 
                                     <div className="col-md-3">
                                         <img
-                                            src={`http://localhost:5000${phim.poster}`}
+                                            src={`https://web-dat-ve-xem-phim-api.onrender.com${phim.poster}`}
                                             alt={phim.ten_phim}
                                             className="img-fluid rounded-start h-100"
                                             style={{

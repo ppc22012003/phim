@@ -23,8 +23,8 @@ function AddShowtime() {
         const fetchInitialData = async () => {
             try {
                 const [movieRes, rapRes] = await Promise.all([
-                    axios.get("http://localhost:5000/api/phim"),
-                    axios.get("http://localhost:5000/api/rap")
+                    axios.get("https://web-dat-ve-xem-phim-api.onrender.com/api/phim"),
+                    axios.get("https://web-dat-ve-xem-phim-api.onrender.com/api/rap")
                 ]);
                 setMovies(movieRes.data);
                 setRaps(rapRes.data);
@@ -45,7 +45,7 @@ function AddShowtime() {
         }
 
         axios
-            .get(`http://localhost:5000/api/phong-chieu?ma_rap=${maRap}`)
+            .get(`https://web-dat-ve-xem-phim-api.onrender.com/api/phong-chieu?ma_rap=${maRap}`)
             .then(res => {
                 setPhongs(res.data);
             })
@@ -81,7 +81,7 @@ function AddShowtime() {
 
         try {
             await axios.post(
-                "http://localhost:5000/api/suat-chieu",
+                "https://web-dat-ve-xem-phim-api.onrender.com/api/suat-chieu",
                 showtime
             );
             alert("Thêm suất chiếu thành công");

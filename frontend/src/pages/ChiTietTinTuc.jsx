@@ -15,7 +15,7 @@ function ChiTietTinTuc() {
     useEffect(() => {
 
         axios
-            .get(`http://localhost:5000/api/tin-tuc/${id}`)
+            .get(`https://web-dat-ve-xem-phim-api.onrender.com/api/tin-tuc/${id}`)
             .then((res) => {
 
                 setNews(res.data);
@@ -70,7 +70,7 @@ function ChiTietTinTuc() {
                 <div className="card shadow-lg border-0">
 
                     <img
-                        src={`http://localhost:5000${news.hinh_anh}`}
+                        src={`https://web-dat-ve-xem-phim-api.onrender.com${news.hinh_anh}`}
                         alt=""
                         className="card-img-top"
                         style={{

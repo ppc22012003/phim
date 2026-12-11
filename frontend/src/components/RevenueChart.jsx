@@ -29,7 +29,7 @@ function RevenueChart({ type }) {
 
         axios
 
-            .get(`http://localhost:5000/api/dashboard/revenue?type=${type}`)
+            .get(`https://web-dat-ve-xem-phim-api.onrender.com/api/dashboard/revenue?type=${type}`)
 
             .then(res => {
 

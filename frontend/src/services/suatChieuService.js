@@ -3,7 +3,7 @@ import axios from "axios";
 export const layLichChieu = () => {
 
     return axios.get(
-        "http://localhost:5000/api/lich-chieu"
+        "https://web-dat-ve-xem-phim-api.onrender.com/api/lich-chieu"
     );
 
 };

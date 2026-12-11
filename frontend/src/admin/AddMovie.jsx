@@ -49,7 +49,7 @@ function AddMovie() {
 
                 const uploadRes =
                     await axios.post(
-                        "http://localhost:5000/api/upload-poster",
+                        "https://web-dat-ve-xem-phim-api.onrender.com/api/upload-poster",
                         formData,
                         {
                             headers: {
@@ -65,7 +65,7 @@ function AddMovie() {
 
             // Thêm phim
             await axios.post(
-                "http://localhost:5000/api/phim",
+                "https://web-dat-ve-xem-phim-api.onrender.com/api/phim",
                 {
                     ...movie,
                     poster: posterUrl

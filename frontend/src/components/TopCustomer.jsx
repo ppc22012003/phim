@@ -8,7 +8,7 @@ function TopCustomer() {
     useEffect(() => {
 
         axios
-            .get("http://localhost:5000/api/dashboard/top-customers")
+            .get("https://web-dat-ve-xem-phim-api.onrender.com/api/dashboard/top-customers")
             .then(res => setData(res.data));
 
     }, []);

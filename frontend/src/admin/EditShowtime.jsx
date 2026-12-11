@@ -31,15 +31,15 @@ const loadData = async () => {
     try {
 
         const movieRes = await axios.get(
-            "http://localhost:5000/api/movie-options"
+            "https://web-dat-ve-xem-phim-api.onrender.com/api/movie-options"
         );
 
         const roomRes = await axios.get(
-            "http://localhost:5000/api/room-options"
+            "https://web-dat-ve-xem-phim-api.onrender.com/api/room-options"
         );
 
         const showtimeRes = await axios.get(
-            `http://localhost:5000/api/suat-chieu/${id}`
+            `https://web-dat-ve-xem-phim-api.onrender.com/api/suat-chieu/${id}`
         );
 
         setMovies(movieRes.data);
@@ -107,7 +107,7 @@ const handleSubmit = async (e) => {
         console.log(dataUpdate);
 
         const res = await axios.put(
-            `http://localhost:5000/api/suat-chieu/${id}`,
+            `https://web-dat-ve-xem-phim-api.onrender.com/api/suat-chieu/${id}`,
             dataUpdate
         );
 

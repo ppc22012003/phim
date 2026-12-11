@@ -10,7 +10,7 @@ function NewsList() {
     const [news, setNews] = useState([]);
     const [keyword, setKeyword] = useState("");
 
-    const API_URL = "http://localhost:5000";
+    const API_URL = "https://web-dat-ve-xem-phim-api.onrender.com";
 
     useEffect(() => {
         loadNews();
@@ -38,7 +38,7 @@ const getImageUrl = (item) => {
         path = "/" + path;
     }
 
-    // Kết quả thu được: http://localhost:5000/uploads/tintuc/1787077759611.png
+    // Kết quả thu được: https://web-dat-ve-xem-phim-api.onrender.com/uploads/tintuc/1787077759611.png
     return `${API_URL}${path}`;
 };
     // =========================

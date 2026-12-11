@@ -16,7 +16,7 @@ function Navbar() {
     useEffect(() => {
 
         axios
-            .get("http://localhost:5000/api/rap")
+            .get("https://web-dat-ve-xem-phim-api.onrender.com/api/rap")
             .then((res) => {
 
                 setRaps(res.data);

@@ -1393,10 +1393,10 @@ app.post("/api/momo-payment", async (req, res) => {
     const orderInfo = "Thanh toan ve xem phim";
 
 const redirectUrl =
-    "http://localhost:5000/momo-return";
+    "https://web-dat-ve-xem-phim-api.onrender.com/momo-return";
 
 const ipnUrl =
-    "http://localhost:5000/api/momo-ipn";
+    "https://web-dat-ve-xem-phim-api.onrender.com/api/momo-ipn";
 
     // QUAN TRỌNG
     console.log("REDIRECT URL:", redirectUrl);

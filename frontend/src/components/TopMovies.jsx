@@ -8,7 +8,7 @@ function TopMovies(){
     useEffect(()=>{
 
         axios
-        .get("http://localhost:5000/api/dashboard/top-movies")
+        .get("https://web-dat-ve-xem-phim-api.onrender.com/api/dashboard/top-movies")
         .then(res=>{
 
             setMovies(res.data);

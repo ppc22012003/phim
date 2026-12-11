@@ -34,7 +34,7 @@ function Register() {
         try {
 
             const res = await axios.post(
-                "http://localhost:5000/api/register",
+                "https://web-dat-ve-xem-phim-api.onrender.com/api/register",
                 {
                     ho_ten: form.ho_ten,
                     email: form.email,

@@ -22,7 +22,7 @@ function DanhSachPhim() {
         const maRap = localStorage.getItem("ma_rap");
 
         const res = await axios.get(
-            `http://localhost:5000/api/phim/rap/${maRap}`
+            `https://web-dat-ve-xem-phim-api.onrender.com/api/phim/rap/${maRap}`
         );
 
         setMovies(res.data);
@@ -108,7 +108,7 @@ function DanhSachPhim() {
                             >
 
                                 <img
-                                    src={`http://localhost:5000${movie.poster}`}
+                                    src={`https://web-dat-ve-xem-phim-api.onrender.com${movie.poster}`}
                                     alt={movie.ten_phim}
                                     className="card-img-top"
                                     style={{
