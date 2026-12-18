@@ -30,12 +30,12 @@ function DatVe() {
 
             setShowtime(resShowtime.data);
 
-            const resGhe =
-                await axios.get(
-                    `https://web-dat-ve-xem-phim-api.onrender.com/api/dat-ve/${id}`
-                );
+         const resGhe =
+    await axios.get(
+        `https://web-dat-ve-xem-phim-api.onrender.com/api/ghe/${resShowtime.data.ma_phong}`
+    );
 
-            setGhe(resGhe.data);
+setGhe(resGhe.data);
 
         } catch (err) {
 
