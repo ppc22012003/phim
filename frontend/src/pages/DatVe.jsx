@@ -36,7 +36,8 @@ function DatVe() {
     );
 
 setGhe(resGhe.data);
-
+console.log("THÔNG TIN SUẤT CHIẾU:", resShowtime.data);
+console.log("DANH SÁCH GHẾ:", resGhe.data);
         } catch (err) {
 
             console.log(err);
@@ -409,18 +410,19 @@ const rows = Object.entries(
  <div className="seat-area">
 
 {
-    showtime.ten_phong === "Phòng 1" &&
+    String(showtime.ten_phong).includes("1") &&
     renderPhong1(rows)
 }
 
 {
-    showtime.ten_phong === "Phòng 2" &&
+    String(showtime.ten_phong).includes("2") &&
     renderPhong2(rows)
 }
 
 {
-    showtime.ten_phong === "Phòng 3" &&
+    String(showtime.ten_phong).includes("3") &&
     renderPhong3(rows)
+
 }
 
 </div>
