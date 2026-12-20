@@ -286,10 +286,17 @@ const qrUrl =
     `&accountName=${encodeURIComponent(tenTaiKhoan)}`;
 
    const handleDatVe = async () => {
-
     try {
+        console.log("DỮ LIỆU GỬI ĐẶT VÉ:", {
+            ma_tai_khoan: user.ma_tai_khoan,
+            ma_suat_chieu: maSuatChieu,
+            gheDaChon: seats,
+            tong_tien: tongThanhToan,
+            gioHangCombo: gioHangCombo,
+            phuong_thuc_thanh_toan: phuongThuc
+        });
 
-        await axios.post(
+        const res = await axios.post(
             "https://web-dat-ve-xem-phim-api.onrender.com/api/dat-ve",
             {
                 ma_tai_khoan: user.ma_tai_khoan,
@@ -301,20 +308,24 @@ const qrUrl =
             }
         );
 
-        alert("Thanh toán thành công!");
+        console.log("KẾT QUẢ ĐẶT VÉ:", res.data);
 
+        alert("Thanh toán thành công!");
         navigate("/");
 
     } catch (err) {
+        console.error("LỖI ĐẶT VÉ:", err.response?.data || err);
 
-        console.log(err);
-
-        alert("Thanh toán thất bại!");
-
+        alert(
+            "Thanh toán thất bại: " +
+            (
+                err.response?.data?.error ||
+                err.response?.data?.message ||
+                err.message
+            )
+        );
     }
-
 };
-
     return (
 
         <div
