@@ -1001,79 +1001,47 @@ app.post("/api/dat-ve", async (req, res) => {
 
         for (const combo of gioHangCombo) {
 
-            console.log(
-                "Đang lưu combo:",
-                combo
-            );
+    console.log("Đang lưu combo:", combo);
 
-            await new Promise(
-                (resolve, reject) => {
+    await new Promise((resolve, reject) => {
 
-                    const sqlCombo = `
-                        INSERT INTO chi_tiet_combo
-                        (
-                            ma_dat_ve,
-                            ma_combo,
-                            so_luong,
-                            don_gia
-                        )
-                        VALUES (?, ?, ?, ?)
-                    `;
+        const sqlCombo = `
+            INSERT INTO chi_tiet_combo (
+                ma_dat_ve,
+                ma_combo,
+                so_luong,
+                gia_combo
+            )
+            VALUES (?, ?, ?, ?)
+        `;
 
-                    db.query(
-                        sqlCombo,
-                        [
-                            maDatVe,
-                            combo.ma_combo,
-                            Number(combo.soLuong),
-                            Number(combo.gia)
-                        ],
-                        (err, result) => {
+        db.query(
+            sqlCombo,
+            [
+                maDatVe,
+                combo.ma_combo,
+                Number(combo.soLuong),
+                Number(combo.gia)
+            ],
+            (err, result) => {
 
-                            if (err) {
-
-                                console.log(
-                                    "================================="
-                                );
-
-                                console.log(
-                                    "LỖI LƯU COMBO"
-                                );
-
-                                console.log(
-                                    "COMBO:",
-                                    combo
-                                );
-
-                                console.log(
-                                    "ERROR:",
-                                    err
-                                );
-
-                                console.log(
-                                    "================================="
-                                );
-
-                                reject(err);
-
-                            } else {
-
-                                console.log(
-                                    "ĐÃ LƯU XONG COMBO:",
-                                    combo.ma_combo
-                                );
-
-                                resolve(result);
-
-                            }
-
-                        }
+                if (err) {
+                    console.log("LỖI LƯU COMBO:", err);
+                    reject(err);
+                } else {
+                    console.log(
+                        "ĐÃ LƯU XONG COMBO:",
+                        combo.ma_combo
                     );
-
+                    resolve(result);
                 }
-            );
 
-        }
+            }
+        );
+
+    });
+
+}
 
         // =====================================================
         // HOÀN TẤT
